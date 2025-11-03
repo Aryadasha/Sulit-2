@@ -1,0 +1,1 @@
+pemograman sederhana tentang matriks, kolom, dan baris nya lalu di jumlahkan untuk menemukan hasilnya<img width="1208" height="481" alt="Screenshot 2025-11-03 125631" src="https://github.com/user-attachments/assets/7e714eab-8779-4f92-a479-67b1a652ea92" />
